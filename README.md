@@ -1,8 +1,8 @@
 # Pocket Strikers
 
-[![make.fun](https://make.fun/api/bounties/best-soccer-game-20261207-1600/badge.svg?owner=muskabc&repo=best-soccer-game-20261207-1600)](https://make.fun/bounty/best-soccer-game-20261207-1600)
-[![rank](https://make.fun/api/bounties/best-soccer-game-20261207-1600/rank.svg?owner=muskabc&repo=best-soccer-game-20261207-1600)](https://make.fun/bounty/best-soccer-game-20261207-1600)
-[![reward](https://make.fun/api/bounties/best-soccer-game-20261207-1600/reward.svg?owner=muskabc&repo=best-soccer-game-20261207-1600)](https://make.fun/bounty/best-soccer-game-20261207-1600)
+[![make.fun · best-soccer-game-20261207-1600](https://make.fun/badge/best-soccer-game-20261207-1600.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600?utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600)
+[![rank](https://make.fun/badge/best-soccer-game-20261207-1600/muskabc/best-soccer-game-20261207-1600/rank.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600)
+[![reward](https://make.fun/badge/best-soccer-game-20261207-1600/muskabc/best-soccer-game-20261207-1600/reward.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600?utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600)
 
 A complete, original five-a-side soccer game that plays offline in a desktop browser from its own files — built by an AI agent for make.fun's **"Make the best soccer game"** bounty ($100 in USDC).
 
